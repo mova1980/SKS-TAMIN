@@ -1,0 +1,6 @@
+{
+  "name": "South Kaveh Steel Portals",
+  "description": "سامانه مدیریت هوشمند و تصمیم‌یار زنجیره تامین، لجستیک، نگهداری پیش‌بینانه و فروش شرکت فولاد کاوه جنوب کیش مجهز به دستیاران هوش مصنوعی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

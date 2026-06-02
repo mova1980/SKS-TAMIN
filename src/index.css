@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Modam';
+  src: local('Modam'), local('Modam Regular'), local('Modam-Regular'),
+       url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Modam';
+  src: local('Modam Medium'), local('Modam-Medium'),
+       url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Modam';
+  src: local('Modam Bold'), local('Modam-Bold'),
+       url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Modam';
+  src: local('Modam Black'), local('Modam-Black'),
+       url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Black.woff2') format('woff2');
+  font-weight: 950;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Modam", "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-bento-bg: #0B0F19;
+  --color-bento-card: #151B28;
+  --color-bento-accent: #F59E0B;
+  --color-bento-text: #E2E8F0;
+  --color-bento-muted: #64748B;
+  --color-bento-border: rgba(148, 163, 184, 0.1);
+}
+
+.english-sans,
+[lang="en"],
+.font-mono,
+[class*="font-mono"],
+span.font-mono,
+div.font-mono,
+td.font-mono,
+span.text-[10px].leading-none,
+.latin-number,
+input[type="text"],
+input[type="password"] {
+  font-family: "JetBrains Mono", ui-sans-serif, system-ui, -apple-system, sans-serif !important;
+}
+
+body {
+  font-family: var(--font-sans);
+  direction: rtl;
+  text-align: right;
+  background-color: var(--color-bento-bg);
+  color: var(--color-bento-text);
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0f19;
+}
+::-webkit-scrollbar-thumb {
+  background: #151b28;
+  border: 1px solid rgba(148, 163, 184, 0.1);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1e293b;
+}
+
+.map-gradient {
+  background: radial-gradient(circle, #1e293b 0%, #0b0f19 100%);
+}
+
+/* Custom Bento components transition styling */
+.bento-card {
+  background-color: var(--color-bento-card);
+  border: 1px solid var(--color-bento-border);
+  border-radius: 12px;
+  padding: 16px;
+  transition: all 0.2s ease-in-out;
+}
+
+.bento-card:hover {
+  border-color: rgba(245, 158, 11, 0.3);
+  box-shadow: 0 4px 20px -2px rgba(11, 15, 25, 0.5);
+}
+
+.bento-card-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-bento-accent);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--color-bento-border);
+  padding-bottom: 8px;
+}
